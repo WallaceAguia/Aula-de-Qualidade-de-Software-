@@ -1,0 +1,10 @@
+{
+  "login_valido": {
+    "usuario": "tomsmith",
+    "senha": "SuperSecretPassword!"
+  },
+  "login_invalido": {
+    "usuario": "usuario_ficticio",
+    "senha": "senha_errada_123"
+  }
+}
