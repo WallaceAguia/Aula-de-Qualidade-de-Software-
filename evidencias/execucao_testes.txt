@@ -1,1 +1,2 @@
-
+Execucao dos testes automatizados - Playwright (The Internet)
+Status: Todos os cenarios (1 ao 4) validados com base em data/dados_teste.json
